@@ -1,0 +1,568 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "背景",
+          "assetId": "39bd4c26a52b28a9d083c1771ac5be52",
+          "md5ext": "39bd4c26a52b28a9d083c1771ac5be52.svg",
+          "dataFormat": "svg",
+          "bitmapResolution": 1,
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "講座：星集め",
+      "variables": {
+        "git-fixture-variable-表示した数": [
+          "表示した数",
+          0
+        ],
+        "git-fixture-variable-最後の個数": [
+          "最後の個数",
+          0
+        ],
+        "git-fixture-variable-最後の間隔": [
+          "最後の間隔",
+          0
+        ],
+        "git-fixture-variable-クローンか": [
+          "クローンか",
+          0
+        ]
+      },
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "git-fixture-block-1": {
+          "opcode": "procedures_definition",
+          "next": "git-fixture-block-5",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "git-fixture-block-2"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 420,
+          "y": 40
+        },
+        "git-fixture-block-2": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "git-fixture-block-1",
+          "inputs": {
+            "git-fixture-argument-星を並べる-0": [
+              1,
+              "git-fixture-block-3"
+            ],
+            "git-fixture-argument-星を並べる-1": [
+              1,
+              "git-fixture-block-4"
+            ]
+          },
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "星を並べる %s %s",
+            "argumentids": "[\"git-fixture-argument-星を並べる-0\",\"git-fixture-argument-星を並べる-1\"]",
+            "warp": "false",
+            "argumentnames": "[\"個数\",\"間隔\"]",
+            "argumentdefaults": "[5,60]"
+          }
+        },
+        "git-fixture-block-3": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-2",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "個数",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "git-fixture-block-4": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-2",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "間隔",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "git-fixture-block-5": {
+          "opcode": "looks_hide",
+          "next": "git-fixture-block-6",
+          "parent": "git-fixture-block-1",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-6": {
+          "opcode": "data_setvariableto",
+          "next": "git-fixture-block-7",
+          "parent": "git-fixture-block-5",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "表示した数",
+              "git-fixture-variable-表示した数"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-7": {
+          "opcode": "data_setvariableto",
+          "next": "git-fixture-block-9",
+          "parent": "git-fixture-block-6",
+          "inputs": {
+            "VALUE": [
+              2,
+              "git-fixture-block-8"
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "最後の個数",
+              "git-fixture-variable-最後の個数"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-8": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-7",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "個数",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-9": {
+          "opcode": "data_setvariableto",
+          "next": "git-fixture-block-11",
+          "parent": "git-fixture-block-7",
+          "inputs": {
+            "VALUE": [
+              2,
+              "git-fixture-block-10"
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "最後の間隔",
+              "git-fixture-variable-最後の間隔"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-10": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-9",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "間隔",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-11": {
+          "opcode": "motion_gotoxy",
+          "next": "git-fixture-block-12",
+          "parent": "git-fixture-block-9",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                "-160"
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-12": {
+          "opcode": "control_repeat",
+          "next": null,
+          "parent": "git-fixture-block-11",
+          "inputs": {
+            "TIMES": [
+              2,
+              "git-fixture-block-13"
+            ],
+            "SUBSTACK": [
+              2,
+              "git-fixture-block-14"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-13": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-12",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "個数",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-14": {
+          "opcode": "control_create_clone_of",
+          "next": "git-fixture-block-16",
+          "parent": "git-fixture-block-12",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "git-fixture-block-15"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-15": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "git-fixture-block-14",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "git-fixture-block-16": {
+          "opcode": "motion_changexby",
+          "next": "git-fixture-block-18",
+          "parent": "git-fixture-block-14",
+          "inputs": {
+            "DX": [
+              2,
+              "git-fixture-block-17"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-17": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "git-fixture-block-16",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "間隔",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-18": {
+          "opcode": "data_changevariableby",
+          "next": null,
+          "parent": "git-fixture-block-16",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "表示した数",
+              "git-fixture-variable-表示した数"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-19": {
+          "opcode": "event_whenkeypressed",
+          "next": "git-fixture-block-20",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "KEY_OPTION": [
+              "g",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 30,
+          "y": 40
+        },
+        "git-fixture-block-20": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "git-fixture-block-19",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "git-fixture-block-21"
+            ],
+            "SUBSTACK": [
+              2,
+              "git-fixture-block-23"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-21": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "git-fixture-block-20",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "git-fixture-block-22"
+            ],
+            "OPERAND2": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-22": {
+          "opcode": "data_variable",
+          "next": null,
+          "parent": "git-fixture-block-21",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "クローンか",
+              "git-fixture-variable-クローンか"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-23": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "git-fixture-block-20",
+          "inputs": {
+            "git-fixture-argument-星を並べる-0": [
+              1,
+              [
+                4,
+                "6"
+              ]
+            ],
+            "git-fixture-argument-星を並べる-1": [
+              1,
+              [
+                4,
+                "60"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "星を並べる %s %s",
+            "argumentids": "[\"git-fixture-argument-星を並べる-0\",\"git-fixture-argument-星を並べる-1\"]",
+            "warp": "false"
+          }
+        },
+        "git-fixture-block-24": {
+          "opcode": "control_start_as_clone",
+          "next": "git-fixture-block-25",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 30,
+          "y": 460
+        },
+        "git-fixture-block-25": {
+          "opcode": "data_setvariableto",
+          "next": "git-fixture-block-26",
+          "parent": "git-fixture-block-24",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "クローンか",
+              "git-fixture-variable-クローンか"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-26": {
+          "opcode": "looks_show",
+          "next": "git-fixture-block-27",
+          "parent": "git-fixture-block-25",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-27": {
+          "opcode": "control_wait",
+          "next": "git-fixture-block-28",
+          "parent": "git-fixture-block-26",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "1.8"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "git-fixture-block-28": {
+          "opcode": "control_delete_this_clone",
+          "next": null,
+          "parent": "git-fixture-block-27",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {
+        "git-fixture-note-29": {
+          "blockId": null,
+          "x": 820,
+          "y": 30,
+          "width": 270,
+          "height": 150,
+          "minimized": false,
+          "text": "Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。"
+        }
+      },
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "星",
+          "assetId": "378a0a33ca0f1f1e94fdf7aa0266bc2b",
+          "md5ext": "378a0a33ca0f1f1e94fdf7aa0266bc2b.svg",
+          "dataFormat": "svg",
+          "bitmapResolution": 1,
+          "rotationCenterX": 50,
+          "rotationCenterY": 50
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "size": 35,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "don't rotate",
+      "layerOrder": 1
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.2.0",
+    "agent": ""
+  }
+}
